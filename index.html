@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do list</title>
+    <link rel="stylesheet" href="c.css">
+</head>
+<body>
+    <main>
+        <section class="form-action">
+            <h1>To-do list</h1>
+            <form id="form-list">
+                <input type= "date" id="date" name="date">
+                <input type="text" id="activity" name="activity" >
+                <button type="submit">ADD</button>
+            </form>
+        </section>
+        <section class="todo-section">
+            <h1>List of Activities:</h1>
+            <table id="todo_list">
+                <tr>
+                    <th>No.</th>
+                    <th>Date</th>
+                    <th>Activity</th>
+                    <th>Action</th>
+                </tr>
+            </table>
+        </section>
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>
